@@ -39,7 +39,9 @@ public class RailwayDatasourceEnvironmentPostProcessor implements EnvironmentPos
                 environment.getProperty("DATABASE_URL"),
                 System.getenv("DATABASE_URL"),
                 environment.getProperty("MYSQL_URL"),
-                System.getenv("MYSQL_URL"));
+            System.getenv("MYSQL_URL"),
+            environment.getProperty("MYSQL_PUBLIC_URL"),
+            System.getenv("MYSQL_PUBLIC_URL"));
 
         Map<String, Object> map = new HashMap<>();
 
